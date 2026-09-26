@@ -1,26 +1,23 @@
-# Data Structures and Algorithms Repository :
+# Data Structures and Algorithms (DSA-1)
 
-Welcome to my Data Structures and Algorithms (DSA) tracking workspace. This repository represents the practical implementation of core algorithmic components and data organization mechanisms engineered to achieve computational efficiency.
+Core data structures and algorithms in C++, all written from scratch with
+manual memory management. 47 programs — lists, sorting, searching,
+recursion, problem sets and a graph capstone.
 
----
+## What's inside
 
-### Repository Structure and Topic Breakdown
+- `linkedlist` — singly linked lists built by hand: insert at
+  front/middle/end, delete, traverse (all in `alloperationtogether.cpp`),
+  plus circular lists
+- `BUBBLE SORT`, `SELECTION SORT`, `Insertion sort` — each in both
+  ascending and descending order
+- `Searching` — binary search on ascending and descending arrays
+- `Recursion` — array sums, counting problems, backtracking practice
+- `Problem Set 1`, `problem set 2` — numbered academic problems
+- `FINAL` — graph traversals (`bfsdfs.cpp`, `graph.cpp`) and `vector` use
 
-The codebase is organized into dedicated directories structured around foundational data arrangements and algorithmic paradigms:
+## How to run
 
-*   **Linear Data Structures:**
-    *   `linkedlist`: Dynamic custom data linking frameworks implementing nodal tracking, sequences, and manual memory manipulation.
-
-*   **Classical Sorting and Searching Implementations:**
-    *   `BUBBLE SORT`: Comparative sorting algorithm implementation optimizing positional value shifting.
-    *   `SELECTION SORT`: Unsorted array segmentation mapping to select boundary values in sequential passes.
-    *   `Insertion sort`: Iterative sorting methodology optimizing sub-array value placements sequentially.
-    *   `Searching`: Core index mapping workflows focusing on lookup performance.
-
-*   **Algorithmic Paradigms:**
-    *   `Recursion`: Multi-level backtracking patterns and state-stack traversal logic.
-
-*   **Academic Problem Sets and Evaluations:**
-    *   `Problem Set 1`: Complex computational puzzles assigned to test spatial and temporal algorithm limits.
-    *   `problem set 2`: Secondary academic problem configurations evaluating dynamic programming data paths.
-    *   `FINAL`: Definitive programmatic builds representing comprehensive academic evaluation targets.
+```bash
+g++ "linkedlist/alloperationtogether.cpp" -o ll && ./ll
+g++ "FINAL/bfsdfs.cpp" -o bfsdfs && ./bfsdfs
